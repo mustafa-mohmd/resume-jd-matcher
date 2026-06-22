@@ -4,7 +4,7 @@ pymupdf
 faiss-cpu
 sentence-transformers
 scikit-learn
-python-dotenv
-google-generativeai
 numpy
 pandas
+groq
+python-dotenv
