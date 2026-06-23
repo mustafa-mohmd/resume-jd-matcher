@@ -1,5 +1,5 @@
 import fitz
-def parse_resume(file_path):
+def extract_pdf_text(file_path):
     doc = fitz.open(file_path)
     text = ""
     for page in doc:
