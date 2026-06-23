@@ -2,7 +2,6 @@ from src.parser import extract_pdf_text
 from src.chunker import chunk_text
 from src.embeddings import get_embeddings
 from src.vector_store import create_index, save_index
-from src.retriever import search
 from src.skill_extractor import extract_skills
 from src.scorer import calculate_score
 
@@ -35,6 +34,8 @@ score = calculate_score(
 )
 
 print(f"Match Score: {score}%")
+
+from src.retriever import search
 
 results = search(job_text)
 

@@ -1,0 +1,96 @@
+AI/ML Engineer Intern
+
+Location: Hyderabad, India
+
+Job Type: Internship / Entry-Level
+
+About the Role
+
+We are seeking a motivated AI/ML Engineer Intern to join our team. The ideal candidate should have a strong foundation in Machine Learning, Data Science, and Software Development, with a passion for building intelligent systems and solving real-world problems using AI technologies.
+
+Key Responsibilities
+
+* Develop, train, and evaluate machine learning models.
+* Perform data preprocessing, feature engineering, and exploratory data analysis.
+* Build and optimize predictive models for classification, regression, and recommendation tasks.
+* Work with large datasets and databases.
+* Develop REST APIs for deploying machine learning models.
+* Collaborate with cross-functional teams to integrate AI solutions into applications.
+* Research and implement state-of-the-art AI and Generative AI techniques.
+* Monitor model performance and improve model accuracy.
+
+Required Skills
+
+* Python
+* Machine Learning
+* Data Structures and Algorithms
+* Statistics and Probability
+* SQL
+* Pandas
+* NumPy
+* Scikit-learn
+* Git and GitHub
+* FastAPI or Flask
+* Data Visualization
+* Feature Engineering
+* Model Evaluation
+
+Preferred Skills
+
+* Deep Learning
+* PyTorch
+* TensorFlow
+* Natural Language Processing (NLP)
+* Computer Vision
+* Generative AI
+* Large Language Models (LLMs)
+* RAG (Retrieval-Augmented Generation)
+* LangChain
+* Vector Databases (FAISS, ChromaDB, Pinecone)
+* Docker
+* AWS, Azure, or GCP
+* MLOps
+* CI/CD Pipelines
+
+Education
+
+* Pursuing or completed a Bachelor's degree in Computer Science, Artificial Intelligence, Data Science, Information Technology, or a related field.
+
+Preferred Projects
+
+* AI Chatbots
+* Resume Screening Systems
+* Recommendation Systems
+* Computer Vision Applications
+* NLP Projects
+* RAG-based Applications
+* Intrusion Detection Systems using Machine Learning
+* Predictive Analytics Projects
+
+Interview Topics
+
+* Python Programming
+* Machine Learning Algorithms
+* Classification and Regression
+* Feature Selection Techniques
+* Model Evaluation Metrics
+* Neural Networks
+* Deep Learning Fundamentals
+* NLP Concepts
+* Generative AI and LLMs
+* RAG Architecture
+* REST APIs
+* SQL Queries
+* System Design Basics
+
+Nice to Have
+
+* Open Source Contributions
+* Hackathon Participation
+* Research Publications
+* Cloud Certifications
+* AI/ML Portfolio Projects
+
+Expected Outcome
+
+The candidate should demonstrate strong problem-solving skills, practical AI/ML project experience, and the ability to build end-to-end machine learning solutions.

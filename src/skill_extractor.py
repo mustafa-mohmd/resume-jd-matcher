@@ -2,15 +2,31 @@
 SKILLS = {
     "python",
     "java",
-    "c++",
     "sql",
+    "git",
+    "rest api",
+    "machine learning",
+    "deep learning",
+    "artificial intelligence",
+    "nlp",
+    "llm",
+    "transformers",
+    "scikit-learn",
+    "pandas",
+    "numpy",
+    "tensorflow",
+    "pytorch",
+    "fastapi",
     "docker",
-    "aws",
     "kubernetes",
-    "react",
-    "nodejs",
-    "mongodb",
-    "fastapi"
+    "aws",
+    "mlops",
+    "mlflow",
+    "langchain",
+    "hugging face",
+    "vector database",
+    "rag",
+    "prompt engineering"
 }
 
 def extract_skills(text):
