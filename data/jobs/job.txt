@@ -1,96 +1,23 @@
-AI/ML Engineer Intern
+We are looking for a motivated and curious software development engineer I (SDE I) to join our engineering team. As an SDE I, you will work alongside experienced engineers on production-grade systems, gain hands-on experience with modern DevOps practices, and support machine learning integrations. This is a great opportunity for someone who wants to build strong backend fundamentals while
+also getting early exposure to DevOps and real-world ML applications.
 
-Location: Hyderabad, India
+Selected intern's day-to-day responsibilities include:
 
-Job Type: Internship / Entry-Level
+Assist in designing and building scalable APIs and backend services.
+Write clean, maintainable, and testable code in Python (Django/Flask) and JavaScript (Node.js).
+Participate in code reviews and help improve system design and performance.
+Work with relational and NoSQL databases, including schema changes and optimization.
+Help maintain and enhance CI/CD pipelines and deployment workflows.
+Hands-on with containerization (Docker) and cloud infrastructure (AWS/GCP/Digital Ocean).
+Monitor application health, log performance metrics, and contribute to reliability improvements.
+Support integration of ML models and APIs (e.g., OpenCV, LLMs like OpenAI).
+Assist in model deployment, testing, and performance tuning in production environments.
+Collaborate with ML engineers and gain exposure to real-world machine learning systems.
+Only those candidates can apply who:
 
-About the Role
-
-We are seeking a motivated AI/ML Engineer Intern to join our team. The ideal candidate should have a strong foundation in Machine Learning, Data Science, and Software Development, with a passion for building intelligent systems and solving real-world problems using AI technologies.
-
-Key Responsibilities
-
-* Develop, train, and evaluate machine learning models.
-* Perform data preprocessing, feature engineering, and exploratory data analysis.
-* Build and optimize predictive models for classification, regression, and recommendation tasks.
-* Work with large datasets and databases.
-* Develop REST APIs for deploying machine learning models.
-* Collaborate with cross-functional teams to integrate AI solutions into applications.
-* Research and implement state-of-the-art AI and Generative AI techniques.
-* Monitor model performance and improve model accuracy.
-
-Required Skills
-
-* Python
-* Machine Learning
-* Data Structures and Algorithms
-* Statistics and Probability
-* SQL
-* Pandas
-* NumPy
-* Scikit-learn
-* Git and GitHub
-* FastAPI or Flask
-* Data Visualization
-* Feature Engineering
-* Model Evaluation
-
-Preferred Skills
-
-* Deep Learning
-* PyTorch
-* TensorFlow
-* Natural Language Processing (NLP)
-* Computer Vision
-* Generative AI
-* Large Language Models (LLMs)
-* RAG (Retrieval-Augmented Generation)
-* LangChain
-* Vector Databases (FAISS, ChromaDB, Pinecone)
-* Docker
-* AWS, Azure, or GCP
-* MLOps
-* CI/CD Pipelines
-
-Education
-
-* Pursuing or completed a Bachelor's degree in Computer Science, Artificial Intelligence, Data Science, Information Technology, or a related field.
-
-Preferred Projects
-
-* AI Chatbots
-* Resume Screening Systems
-* Recommendation Systems
-* Computer Vision Applications
-* NLP Projects
-* RAG-based Applications
-* Intrusion Detection Systems using Machine Learning
-* Predictive Analytics Projects
-
-Interview Topics
-
-* Python Programming
-* Machine Learning Algorithms
-* Classification and Regression
-* Feature Selection Techniques
-* Model Evaluation Metrics
-* Neural Networks
-* Deep Learning Fundamentals
-* NLP Concepts
-* Generative AI and LLMs
-* RAG Architecture
-* REST APIs
-* SQL Queries
-* System Design Basics
-
-Nice to Have
-
-* Open Source Contributions
-* Hackathon Participation
-* Research Publications
-* Cloud Certifications
-* AI/ML Portfolio Projects
-
-Expected Outcome
-
-The candidate should demonstrate strong problem-solving skills, practical AI/ML project experience, and the ability to build end-to-end machine learning solutions.
+will be graduated in the year of 2027 and later
+has minimum 6 months of technical internship experience
+are available for the work from home job/internship for duration of 6 months
+can start the work from home job/internship immediately
+can give 42 hours per week to the internship
+have relevant skills and interests

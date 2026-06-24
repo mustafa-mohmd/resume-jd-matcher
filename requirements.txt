@@ -1,3 +1,4 @@
+# run once: python -m spacy download en_core_web_sm
 fastapi
 uvicorn
 pymupdf
@@ -8,3 +9,6 @@ numpy
 pandas
 groq
 python-dotenv
+nltk
+spacy
+rapidfuzz
